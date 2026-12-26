@@ -3,7 +3,7 @@
 **FusionDB** is a high-performance, multimodal, ACID-compliant database written in Rust. It combines relational SQL, vector search, full-text search, and AI-native embedding into a single engine, with zero external dependencies at runtime.
 
 ![CI Status](https://github.com/last-emo-boy/FusionDB/actions/workflows/ci.yml/badge.svg)
-![License](https://img.shields.io/badge/license-AGPL--3.0-blue.svg)
+![License](https://img.shields.io/badge/license-MITNC--1.0-blue.svg)
 ![Rust](https://img.shields.io/badge/rust-2021%20edition-orange)
 
 ---
@@ -1050,7 +1050,7 @@ FusionDB/
 ├── benchmark.py                    # Comprehensive performance benchmark
 ├── Cargo.toml                      # Dependencies
 ├── Dockerfile                      # Container build
-└── LICENSE                         # GNU AGPL v3.0
+└── LICENSE                         # MITNC-1.0
 ```
 
 ---
@@ -1154,5 +1154,4 @@ cargo fmt
 
 ## License
 
-Distributed under the GNU Affero General Public License v3.0 only. See
-`LICENSE` for the complete terms.
+Distributed under [MITNC-1.0](LICENSE) (MIT + NO CLAUDE).
